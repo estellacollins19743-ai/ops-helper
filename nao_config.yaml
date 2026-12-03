@@ -1,0 +1,10 @@
+project_name: ops-helper
+databases:
+- name: duckdb-jaffle-shop
+  templates:
+  - columns
+  - preview
+  include: []
+  exclude: []
+  type: duckdb
+  path: ./jaffle_shop.duckdb
